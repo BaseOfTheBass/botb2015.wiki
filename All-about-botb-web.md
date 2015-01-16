@@ -21,8 +21,27 @@ not yet
 | offset | pagination | ?offset=1 |      |
 | max    | max length | ?max=10   | ~100 |
 
-- GET /api/profiles/:artist_name
-- GET /api/latest_media/:artist_name?/:media_type
-- GET /api/latest_event/:event_name?
-- GET /api/recently_events
-- GET /api/
+### IF description
+
+- [[GET /api/biography]]
+- [[GET /api/profiles/:artist_name]]
+- [[GET /api/latest_media/:media_type]]
+- [[GET /api/recently_events]]
+- [[GET /api/photos/:album_name]]
+- [[GET /api/past_events/:event_type]]
+
+### options
+
+- :artist_name  
+artist name from artists list
+- :media_type
+  - sound:soundcloud
+  - mix:mixcloud
+  - video:youtube,vimeo
+  - all: all of medias
+- album_name  
+Flickr album name
+- event_type
+  - music: DJ,LIVE,Band,VJ music event
+  - Installation: video, sound any art event
+  - other: others
