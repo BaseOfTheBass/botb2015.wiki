@@ -14,6 +14,20 @@ not yet
 
 ## API
 
+### Response
+
+always result from JSON
+
+#### HTTP STATUS
+
+| **STATUS** |     **Mean**    |
+| ---------- | --------------- |
+|     200    |        OK       |
+|     404    |     no data     |
+|     500    |   system error  |
+|     503    | parameter error |
+
+
 ### parameters
 
 | name   | type       | sample    | note |
